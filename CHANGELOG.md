@@ -1,3 +1,27 @@
+# [1.4.0](https://github.com/rafael-graunke/spellsplice/compare/v1.3.0...v1.4.0) (2026-12-03)
+
+
+### Bug Fixes
+
+* **live:** truncate card name, keep mana cost visible ([de671c5](https://github.com/rafael-graunke/spellsplice/commit/de671c5b68f1c13fd4c8e249c40ffea0c2f8a63e))
+* **theme:** apply stored theme before first paint ([ba6b836](https://github.com/rafael-graunke/spellsplice/commit/ba6b836f8f37e7f66f4831944e2e9ffd6196f8e0))
+
+
+### Features
+
+* **annotations:** replace deck stack with slot-based annotations ([6f23d46](https://github.com/rafael-graunke/spellsplice/commit/6f23d4672544f1149edf5768224710930fa4f85a))
+* **cards:** first-run download/prepare progress bar ([29764ce](https://github.com/rafael-graunke/spellsplice/commit/29764ce2b2d36909199878454b96a931489fa848))
+* **cards:** serve timeline card data from offline bulk ([ae3ea7f](https://github.com/rafael-graunke/spellsplice/commit/ae3ea7f6b1ffea00ca5d6d8708857fb5d8fbbfd5))
+* **cards:** source canonical printing from oracle-cards bulk ([0328289](https://github.com/rafael-graunke/spellsplice/commit/032828977109dcb0790ce4fd6d5abe14eb24e717))
+* **overlay:** share live renderers with timeline ([08bc07b](https://github.com/rafael-graunke/spellsplice/commit/08bc07b21565d636293e8811808cf83c850ef0a6))
+
+
+### Performance Improvements
+
+* **cards:** two-store name-keyed card DB, no secondary indexes ([74efe76](https://github.com/rafael-graunke/spellsplice/commit/74efe7634534ad1d5c71c840ec69fd2e036f5c43))
+* **live:** stop drag re-renders from cascading through the tree ([1da5958](https://github.com/rafael-graunke/spellsplice/commit/1da5958b3eda05f4535ecf82466dfc94b34ef2bb))
+* **preview:** drive playback time via ref, not React state ([6e767b7](https://github.com/rafael-graunke/spellsplice/commit/6e767b79ad8267ecb06544f5e347ef57e39a276d))
+
 # [1.3.0](https://github.com/rafael-graunke/spellsplice/compare/v1.2.1...v1.3.0) (2026-07-21)
 
 
